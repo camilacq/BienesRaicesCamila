@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rerum, doloribus. Vitae sunt rem deleniti ullam ab, veniam a">
+    <meta name="keyword" content="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rerum, doloribus. Vitae sunt rem deleniti ullam ab, veniam a ">
+    <meta name="author" content="Camila Castro">
+    <meta name="owner" content="INA de Mora">
+    <meta name="robots" content="Index, follow">
+
+    <title>Contacto</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/normalize.css">
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+
+     <!--
+    **********************************************************
+    **********************************************************
+    INICIO DEL HEADER
+    -->
+    <header class="site-header">
+
+        <div class="contenedor contenido-header">
+            <div class="barra">
+                <figure>
+                    <a href="../index.html">
+                        <img src="../mutimedia/imagenes/logo.svg" alt="logo principal de bienes raices">
+                    </a>
+                </figure>
+
+                <div class="mobile-menu">
+
+                    <a href="#navegacion">
+                        <img src="../mutimedia/imagenes/barras.svg" alt="icono de las barras del menu">
+
+                    </a>
+
+                </div>
+
+                <!-- inicio del menu de navegacion -->
+                <nav id="navegacion" class="navegacion">
+                    <a href="../HTML/Nosotros.html">Nosotros</a>
+                    <a href="../HTML/Anuncios.html">Anuncios</a>
+                    <a href="../HTML/Blog.html">Blog</a>
+                    <a href="../HTML/Contacto.html">Contacto</a>
+                </nav>
+                <!-- fin del menu de navegacion -->
+            </div>
+            <!-- fin del div barra -->
+        </div>
+        <!-- fin del div contenedor -->
+
+    </header>
+
+    <!--
+FIN DEL HEADER
+**********************************************************
+**********************************************************
+-->
+
+<!--
+INICIO DE CONTENIDO CONTACTENOS
+**********************************************************
+**********************************************************
+-->
+<section>
+
+    <h1 class="fw-300 centrar-texto">Contacto</h1>
+    <img src="../mutimedia/imagenes/destacada3.jpg" alt="imagen principal de contactos">
+</section>
+
+
+
+<!--
+INICIO DE MAIN DE CONTACTOS
+**********************************************************
+**********************************************************
+-->
+
+<main class="contenedor seccion contenido-centrado">
+    <h2 class="fw-300 centrar-texto">Llenar formulario de Contactos</h2>
+
+    <!-- formulario contactos -->
+
+    <form action="">
+        <fieldset>
+            <legend>Informacion personal</legend>
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Escriba su nombre">
+
+            <label for="e-mail">Correo:</label>
+            <input type="email" name="e-mail" id="e-mail" placeholder="Escriba su correo">
+
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="Escriba su telefono">
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea name="mensaje" id="mensaje"></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Informacion sobre la Propiedad</legend>
+
+            <label for="opciones">Vende o Compra</label>
+
+            <select name="opciones" id="opciones">
+                <option value="comprar">Compra</option>
+                <option value="Vende">Vende</option>
+            </select>
+
+            <label for="cantidad">Cantidad:</label>
+            <input type="number" name="cantidad" id="cantidad" min="0">
+        </fieldset>
+
+        <fieldset>
+            <legend>¿Como desea ser contactado?</legend>
+            <div class="forma-contacto">
+                <label for="telefono">Teléfono</label>
+                <input type="radio" id="telefono" name="contacto" value="Telefono">
+
+                <label for="correo">Correo</label>
+                <input type="radio" id="correo" name="contacto" value="Correo">
+            </div>
+
+            <p>Si su selección fue Teléfono, seleccione fecha y hora</p>
+
+            <label for="fecha">Fecha:</label>
+            <input type="date" id="hora" name="fecha">
+
+            <label for="hora">Hora</label>
+            <input type="time" name="hora" id="hora">            
+        </fieldset>
+
+        <input class="btn botones-2" type="submit" value="Enviar">
+    </form>
+</main>
+
+
+<!-- INICIO DEL FOOTER--> 
+
+    <footer class="site-footer seccion">
+
+        <div class="contenedor contenedor-footer">
+
+            <nav class="navegacion">
+                <a href="../HTML/Anuncios.html">Anuncios</a>
+                <a href="../HTML/Blog.html">Blog</a>
+                <a href="../HTML/Contacto.html">Contacto</a>
+                <a href="../HTML/Nosotros.html">Nosotros</a>
+            </nav>
+
+            <p class="copyright">Todos los derechos Reservados, 2026 &copy;Jeffrey Chavarría J.</p>
+
+        </div>
+
+    </footer>
+
+<!--
+FIN DEL FOOTER
+**********************************************************
+**********************************************************
+-->
+
+
+
+
+
+
+    
+</body>
+</html>
